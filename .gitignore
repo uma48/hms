@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Vite cache
+hms-frontend/.vite/
+hms-frontend/vite.config.ts.timestamp*
+
+# TypeScript build
+hms-backend/dist/
+hms-backend/tsconfig.tsbuildinfo
+
+# Mac / Linux / Windows system files
+.DS_Store
+Thumbs.db
